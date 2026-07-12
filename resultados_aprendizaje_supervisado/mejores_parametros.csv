@@ -1,0 +1,10 @@
+caso,algoritmo,mejor_f1_validacion,parametros
+caso1_uci,RegresionLogistica,0.19628006739926995,"{""clasificador__solver"": ""liblinear"", ""clasificador__l1_ratio"": 0.0, ""clasificador__C"": 0.01}"
+caso1_uci,ArbolDecision,0.22400066725633985,"{""min_samples_split"": 10, ""min_samples_leaf"": 1, ""max_features"": null, ""max_depth"": 18, ""criterion"": ""gini""}"
+caso1_uci,RandomForest,0.2956040687766348,"{""n_estimators"": 200, ""min_samples_split"": 30, ""min_samples_leaf"": 3, ""max_features"": 0.5, ""max_depth"": 25, ""class_weight"": ""balanced_subsample""}"
+caso2_intubacion,RegresionLogistica,0.24633107829742182,"{""clasificador__solver"": ""liblinear"", ""clasificador__l1_ratio"": 0.0, ""clasificador__C"": 0.05}"
+caso2_intubacion,ArbolDecision,0.25307135119642404,"{""min_samples_split"": 50, ""min_samples_leaf"": 20, ""max_features"": null, ""max_depth"": 8, ""criterion"": ""gini""}"
+caso2_intubacion,RandomForest,0.28906421831277673,"{""n_estimators"": 100, ""min_samples_split"": 30, ""min_samples_leaf"": 10, ""max_features"": 0.5, ""max_depth"": 12, ""class_weight"": ""balanced_subsample""}"
+caso3_alto_riesgo,RegresionLogistica,0.4165999927537,"{""clasificador__solver"": ""liblinear"", ""clasificador__l1_ratio"": 1.0, ""clasificador__C"": 0.1}"
+caso3_alto_riesgo,ArbolDecision,0.40853742699874845,"{""min_samples_split"": 30, ""min_samples_leaf"": 1, ""max_features"": null, ""max_depth"": 8, ""criterion"": ""entropy""}"
+caso3_alto_riesgo,RandomForest,0.4443020418476626,"{""n_estimators"": 200, ""min_samples_split"": 2, ""min_samples_leaf"": 5, ""max_features"": 0.5, ""max_depth"": 25, ""class_weight"": ""balanced_subsample""}"

@@ -1,0 +1,4 @@
+caso,descripcion,algoritmo,version,accuracy,precision,recall,f1,TN,FP,FN,TP
+caso1_uci,Predicción de ingreso a UCI,RandomForest,optimizado,0.8975650713685979,0.23012160898035547,0.472168905950096,0.30943396226415093,9375,823,275,246
+caso2_intubacion,Predicción de intubación,RandomForest,optimizado,0.7240671641791044,0.17678182384064736,0.64472190692395,0.2774792379091353,7194,2645,313,568
+caso3_alto_riesgo,Predicción de perfil clínico de alto riesgo,RandomForest,optimizado,0.8197745292618301,0.3340778241016478,0.600821208604838,0.4293961915090428,74639,13417,4472,6731

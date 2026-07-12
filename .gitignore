@@ -1,0 +1,22 @@
+
+# Datos pesados generados
+respaldo_covid19_datos_transformados_michoacan.csv
+datos_preparados_michoacan/*.csv
+datos_preparados_michoacan/*.parquet
+
+# Modelos entrenados
+resultados_aprendizaje_supervisado/modelos/
+*.joblib
+*.pkl
+
+# Entornos y caché de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Archivos del sistema y editores
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

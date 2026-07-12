@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+     Clase 0       0.95      0.78      0.85      9839
+     Clase 1       0.19      0.57      0.28       881
+
+    accuracy                           0.76     10720
+   macro avg       0.57      0.67      0.57     10720
+weighted avg       0.89      0.76      0.81     10720
